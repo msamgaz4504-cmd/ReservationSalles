@@ -19,3 +19,8 @@ java -jar ReservationSalles.jar
 ## Database
 The database is included in the data folder.
 Login credentials are configured in login.properties.
+
+## Auteur
+
+**Réalisé par : Samgaz Meryem**  
+ENSA Safi — Ingénierie des Données et Intelligence Artificielle
