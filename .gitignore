@@ -1,0 +1,11 @@
+﻿*.class
+build/
+out/
+.idea/
+.vscode/
+*.log
+exports/
+data/*.log
+data/*.lck
+data/*.tmp
+data/*.backup
